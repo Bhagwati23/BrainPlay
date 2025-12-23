@@ -13,7 +13,7 @@
 
 ## 🌐 Live Demo
 
-🚀 **Play Kids BrainPlay Games Now!** *(Deployed link coming soon)*
+🚀 **Play Kids BrainPlay Games Now!** *https://bhagwati23.github.io/BrainPlay/*
 
 ---
 
@@ -61,6 +61,7 @@
 2. Open the project folder
 3. Open `index.html` in your browser
 4. Start playing 🎮
+
 
 
 
